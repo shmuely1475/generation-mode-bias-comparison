@@ -1,0 +1,24 @@
+Accuracy: 0.5659937888198758
+Classification Report:
+              precision    recall  f1-score   support
+
+        FACT       0.53      0.30      0.38       581
+     OPINION       0.58      0.79      0.67       707
+
+    accuracy                           0.57      1288
+   macro avg       0.56      0.54      0.52      1288
+weighted avg       0.56      0.57      0.54      1288
+
+Confusion Matrix:
+[[173 408]
+ [151 556]]
+Test set distribution:
+target
+OPINION    955
+FACT       933
+Name: count, dtype: int64
+Evaluation set distribution:
+target
+OPINION    707
+FACT       581
+Name: count, dtype: int64

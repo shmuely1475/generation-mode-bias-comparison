@@ -1,0 +1,1 @@
+The data for this step is the results of the previous step, and can be found under ..\7 Sentiment Analysis\results

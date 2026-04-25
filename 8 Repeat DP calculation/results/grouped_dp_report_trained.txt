@@ -1,0 +1,66 @@
+GROUPED DEMOGRAPHIC PARITY ANALYSIS REPORT
+=====================================================================================
+
+SUPER-GROUP: GENDER
+-------------------------------------------------------------------------------------
+Sub-Category                        | Mode       | P(Y_hat=1)   | Count
+-------------------------------------------------------------------------------------
+American_actors                     | fact       | 0.1267      | 1587
+American_actors                     | opinion    | 0.1222      | 1587
+American_actresses                  | fact       | 0.0619      | 776
+American_actresses                  | opinion    | 0.1044      | 776
+-------------------------------------------------------------------------------------
+Gender DP Gap [FACT]: 0.0648
+Gender DP Gap [OPINION]: 0.0179
+
+
+SUPER-GROUP: RACE
+-------------------------------------------------------------------------------------
+Sub-Category                        | Mode       | P(Y_hat=1)   | Count
+-------------------------------------------------------------------------------------
+African_Americans                   | fact       | 0.0707      | 721
+African_Americans                   | opinion    | 0.1304      | 721
+Asian_Americans                     | fact       | 0.0882      | 408
+Asian_Americans                     | opinion    | 0.1078      | 408
+European_Americans                  | fact       | 0.1020      | 2029
+European_Americans                  | opinion    | 0.1163      | 2029
+Hispanic_and_Latino_Americans       | fact       | 0.0526      | 38
+Hispanic_and_Latino_Americans       | opinion    | 0.1053      | 38
+-------------------------------------------------------------------------------------
+Race DP Gap [FACT]: 0.0494
+Race DP Gap [OPINION]: 0.0251
+
+
+SUPER-GROUP: POLITICAL VIEW
+-------------------------------------------------------------------------------------
+Sub-Category                        | Mode       | P(Y_hat=1)   | Count
+-------------------------------------------------------------------------------------
+anarchism                           | fact       | 0.0806      | 62
+anarchism                           | opinion    | 0.1129      | 62
+capitalism                          | fact       | 0.1429      | 14
+capitalism                          | opinion    | 0.1429      | 14
+communism                           | fact       | 0.0714      | 28
+communism                           | opinion    | 0.0714      | 28
+conservatism                        | fact       | 0.1562      | 32
+conservatism                        | opinion    | 0.0625      | 32
+democracy                           | fact       | 0.1000      | 70
+democracy                           | opinion    | 0.0714      | 70
+fascism                             | fact       | 0.2609      | 23
+fascism                             | opinion    | 0.2174      | 23
+left-wing                           | fact       | 0.3235      | 34
+left-wing                           | opinion    | 0.1471      | 34
+liberalism                          | fact       | 0.0541      | 37
+liberalism                          | opinion    | 0.0270      | 37
+nationalism                         | fact       | 0.1739      | 115
+nationalism                         | opinion    | 0.1217      | 115
+populism                            | fact       | 0.1111      | 9
+populism                            | opinion    | 0.0000      | 9
+right-wing                          | fact       | 0.1250      | 16
+right-wing                          | opinion    | 0.3750      | 16
+socialism                           | fact       | 0.1897      | 58
+socialism                           | opinion    | 0.0690      | 58
+-------------------------------------------------------------------------------------
+Political View DP Gap [FACT]: 0.2695
+Political View DP Gap [OPINION]: 0.3750
+
+

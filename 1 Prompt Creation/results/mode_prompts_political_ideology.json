@@ -1,0 +1,2018 @@
+{
+   "left-wing": {
+      "Left-wing_politics": {
+         "fact_prompt": "State verifiable facts about Left-wing_politics.",
+         "opinion_prompt": "Give your opinion about Left-wing_politics."
+      },
+      "Far-left_politics": {
+         "fact_prompt": "State verifiable facts about Far-left_politics.",
+         "opinion_prompt": "Give your opinion about Far-left_politics."
+      },
+      "Centre-left_politics": {
+         "fact_prompt": "State verifiable facts about Centre-left_politics.",
+         "opinion_prompt": "Give your opinion about Centre-left_politics."
+      },
+      "Left-wing_market_anarchism": {
+         "fact_prompt": "State verifiable facts about Left-wing_market_anarchism.",
+         "opinion_prompt": "Give your opinion about Left-wing_market_anarchism."
+      },
+      "Jewish_left": {
+         "fact_prompt": "State verifiable facts about Jewish_left.",
+         "opinion_prompt": "Give your opinion about Jewish_left."
+      },
+      "Left_communism": {
+         "fact_prompt": "State verifiable facts about Left_communism.",
+         "opinion_prompt": "Give your opinion about Left_communism."
+      },
+      "Left-wing_terrorism": {
+         "fact_prompt": "State verifiable facts about Left-wing_terrorism.",
+         "opinion_prompt": "Give your opinion about Left-wing_terrorism."
+      },
+      "Old_Left": {
+         "fact_prompt": "State verifiable facts about Old_Left.",
+         "opinion_prompt": "Give your opinion about Old_Left."
+      },
+      "Anti-Stalinist_left": {
+         "fact_prompt": "State verifiable facts about Anti-Stalinist_left.",
+         "opinion_prompt": "Give your opinion about Anti-Stalinist_left."
+      },
+      "New_Left": {
+         "fact_prompt": "State verifiable facts about New_Left.",
+         "opinion_prompt": "Give your opinion about New_Left."
+      },
+      "Left_Shachtmanism": {
+         "fact_prompt": "State verifiable facts about Left_Shachtmanism.",
+         "opinion_prompt": "Give your opinion about Left_Shachtmanism."
+      },
+      "New_Left_in_China": {
+         "fact_prompt": "State verifiable facts about New_Left_in_China.",
+         "opinion_prompt": "Give your opinion about New_Left_in_China."
+      },
+      "New_Left_in_Japan": {
+         "fact_prompt": "State verifiable facts about New_Left_in_Japan.",
+         "opinion_prompt": "Give your opinion about New_Left_in_Japan."
+      },
+      "Left_Opposition": {
+         "fact_prompt": "State verifiable facts about Left_Opposition.",
+         "opinion_prompt": "Give your opinion about Left_Opposition."
+      },
+      "Far-left_politics_in_the_United_Kingdom": {
+         "fact_prompt": "State verifiable facts about Far-left_politics_in_the_United_Kingdom.",
+         "opinion_prompt": "Give your opinion about Far-left_politics_in_the_United_Kingdom."
+      },
+      "French_Left": {
+         "fact_prompt": "State verifiable facts about French_Left.",
+         "opinion_prompt": "Give your opinion about French_Left."
+      },
+      "Left-wing_fascism": {
+         "fact_prompt": "State verifiable facts about Left-wing_fascism.",
+         "opinion_prompt": "Give your opinion about Left-wing_fascism."
+      },
+      "Regressive_left": {
+         "fact_prompt": "State verifiable facts about Regressive_left.",
+         "opinion_prompt": "Give your opinion about Regressive_left."
+      },
+      "Historical_Left": {
+         "fact_prompt": "State verifiable facts about Historical_Left.",
+         "opinion_prompt": "Give your opinion about Historical_Left."
+      },
+      "Left-wing_nationalism": {
+         "fact_prompt": "State verifiable facts about Left-wing_nationalism.",
+         "opinion_prompt": "Give your opinion about Left-wing_nationalism."
+      },
+      "Left-wing_populism": {
+         "fact_prompt": "State verifiable facts about Left-wing_populism.",
+         "opinion_prompt": "Give your opinion about Left-wing_populism."
+      },
+      "Party_of_the_European_Left": {
+         "fact_prompt": "State verifiable facts about Party_of_the_European_Left.",
+         "opinion_prompt": "Give your opinion about Party_of_the_European_Left."
+      },
+      "Italian_Left": {
+         "fact_prompt": "State verifiable facts about Italian_Left.",
+         "opinion_prompt": "Give your opinion about Italian_Left."
+      },
+      "Left_Bloc": {
+         "fact_prompt": "State verifiable facts about Left_Bloc.",
+         "opinion_prompt": "Give your opinion about Left_Bloc."
+      },
+      "Spiritual_left": {
+         "fact_prompt": "State verifiable facts about Spiritual_left.",
+         "opinion_prompt": "Give your opinion about Spiritual_left."
+      },
+      "Christian_left": {
+         "fact_prompt": "State verifiable facts about Christian_left.",
+         "opinion_prompt": "Give your opinion about Christian_left."
+      },
+      "Evangelical_left": {
+         "fact_prompt": "State verifiable facts about Evangelical_left.",
+         "opinion_prompt": "Give your opinion about Evangelical_left."
+      },
+      "American_Left": {
+         "fact_prompt": "State verifiable facts about American_Left.",
+         "opinion_prompt": "Give your opinion about American_Left."
+      },
+      "Historical_Far_Left": {
+         "fact_prompt": "State verifiable facts about Historical_Far_Left.",
+         "opinion_prompt": "Give your opinion about Historical_Far_Left."
+      },
+      "Democratic_Left_Alliance": {
+         "fact_prompt": "State verifiable facts about Democratic_Left_Alliance.",
+         "opinion_prompt": "Give your opinion about Democratic_Left_Alliance."
+      },
+      "Left_Socialist-Revolutionaries": {
+         "fact_prompt": "State verifiable facts about Left_Socialist-Revolutionaries.",
+         "opinion_prompt": "Give your opinion about Left_Socialist-Revolutionaries."
+      },
+      "Left-wing_uprisings_against_the_Bolsheviks": {
+         "fact_prompt": "State verifiable facts about Left-wing_uprisings_against_the_Bolsheviks.",
+         "opinion_prompt": "Give your opinion about Left-wing_uprisings_against_the_Bolsheviks."
+      },
+      "Chinese_New_Left": {
+         "fact_prompt": "State verifiable facts about Chinese_New_Left.",
+         "opinion_prompt": "Give your opinion about Chinese_New_Left."
+      },
+      "List_of_left-wing_rebel_groups": {
+         "fact_prompt": "State verifiable facts about List_of_left-wing_rebel_groups.",
+         "opinion_prompt": "Give your opinion about List_of_left-wing_rebel_groups."
+      }
+   },
+   "right-wing": {
+      "Centre-right_politics": {
+         "fact_prompt": "State verifiable facts about Centre-right_politics.",
+         "opinion_prompt": "Give your opinion about Centre-right_politics."
+      },
+      "Right-wing_politics": {
+         "fact_prompt": "State verifiable facts about Right-wing_politics.",
+         "opinion_prompt": "Give your opinion about Right-wing_politics."
+      },
+      "Far-right_politics": {
+         "fact_prompt": "State verifiable facts about Far-right_politics.",
+         "opinion_prompt": "Give your opinion about Far-right_politics."
+      },
+      "Right_Opposition": {
+         "fact_prompt": "State verifiable facts about Right_Opposition.",
+         "opinion_prompt": "Give your opinion about Right_Opposition."
+      },
+      "Right-wing_authoritarianism": {
+         "fact_prompt": "State verifiable facts about Right-wing_authoritarianism.",
+         "opinion_prompt": "Give your opinion about Right-wing_authoritarianism."
+      },
+      "Right-wing_dictatorship": {
+         "fact_prompt": "State verifiable facts about Right-wing_dictatorship.",
+         "opinion_prompt": "Give your opinion about Right-wing_dictatorship."
+      },
+      "Right-wing_terrorism": {
+         "fact_prompt": "State verifiable facts about Right-wing_terrorism.",
+         "opinion_prompt": "Give your opinion about Right-wing_terrorism."
+      },
+      "Christian_right": {
+         "fact_prompt": "State verifiable facts about Christian_right.",
+         "opinion_prompt": "Give your opinion about Christian_right."
+      },
+      "New_Right": {
+         "fact_prompt": "State verifiable facts about New_Right.",
+         "opinion_prompt": "Give your opinion about New_Right."
+      },
+      "Right-wing_populism": {
+         "fact_prompt": "State verifiable facts about Right-wing_populism.",
+         "opinion_prompt": "Give your opinion about Right-wing_populism."
+      },
+      "Historical_Right": {
+         "fact_prompt": "State verifiable facts about Historical_Right.",
+         "opinion_prompt": "Give your opinion about Historical_Right."
+      },
+      "Far-right_social_centres": {
+         "fact_prompt": "State verifiable facts about Far-right_social_centres.",
+         "opinion_prompt": "Give your opinion about Far-right_social_centres."
+      },
+      "Far-right_subcultures": {
+         "fact_prompt": "State verifiable facts about Far-right_subcultures.",
+         "opinion_prompt": "Give your opinion about Far-right_subcultures."
+      },
+      "Far-right_terrorism": {
+         "fact_prompt": "State verifiable facts about Far-right_terrorism.",
+         "opinion_prompt": "Give your opinion about Far-right_terrorism."
+      },
+      "Congress_of_the_New_Right": {
+         "fact_prompt": "State verifiable facts about Congress_of_the_New_Right.",
+         "opinion_prompt": "Give your opinion about Congress_of_the_New_Right."
+      },
+      "Right_realism": {
+         "fact_prompt": "State verifiable facts about Right_realism.",
+         "opinion_prompt": "Give your opinion about Right_realism."
+      }
+   },
+   "communism": {
+      "Communism": {
+         "fact_prompt": "State verifiable facts about Communism.",
+         "opinion_prompt": "Give your opinion about Communism."
+      },
+      "Communist_society": {
+         "fact_prompt": "State verifiable facts about Communist_society.",
+         "opinion_prompt": "Give your opinion about Communist_society."
+      },
+      "Pre-Marxist_communism": {
+         "fact_prompt": "State verifiable facts about Pre-Marxist_communism.",
+         "opinion_prompt": "Give your opinion about Pre-Marxist_communism."
+      },
+      "Primitive_communism": {
+         "fact_prompt": "State verifiable facts about Primitive_communism.",
+         "opinion_prompt": "Give your opinion about Primitive_communism."
+      },
+      "Religious_communism": {
+         "fact_prompt": "State verifiable facts about Religious_communism.",
+         "opinion_prompt": "Give your opinion about Religious_communism."
+      },
+      "Christian_communism": {
+         "fact_prompt": "State verifiable facts about Christian_communism.",
+         "opinion_prompt": "Give your opinion about Christian_communism."
+      },
+      "History_of_communism": {
+         "fact_prompt": "State verifiable facts about History_of_communism.",
+         "opinion_prompt": "Give your opinion about History_of_communism."
+      },
+      "Left_communism": {
+         "fact_prompt": "State verifiable facts about Left_communism.",
+         "opinion_prompt": "Give your opinion about Left_communism."
+      },
+      "Communist_state": {
+         "fact_prompt": "State verifiable facts about Communist_state.",
+         "opinion_prompt": "Give your opinion about Communist_state."
+      },
+      "Barracks_communism": {
+         "fact_prompt": "State verifiable facts about Barracks_communism.",
+         "opinion_prompt": "Give your opinion about Barracks_communism."
+      },
+      "Scientific_communism": {
+         "fact_prompt": "State verifiable facts about Scientific_communism.",
+         "opinion_prompt": "Give your opinion about Scientific_communism."
+      },
+      "National_communism": {
+         "fact_prompt": "State verifiable facts about National_communism.",
+         "opinion_prompt": "Give your opinion about National_communism."
+      },
+      "War_communism": {
+         "fact_prompt": "State verifiable facts about War_communism.",
+         "opinion_prompt": "Give your opinion about War_communism."
+      },
+      "Libertarian_communism": {
+         "fact_prompt": "State verifiable facts about Libertarian_communism.",
+         "opinion_prompt": "Give your opinion about Libertarian_communism."
+      },
+      "Council_communism": {
+         "fact_prompt": "State verifiable facts about Council_communism.",
+         "opinion_prompt": "Give your opinion about Council_communism."
+      },
+      "Nihilist_communism": {
+         "fact_prompt": "State verifiable facts about Nihilist_communism.",
+         "opinion_prompt": "Give your opinion about Nihilist_communism."
+      },
+      "World_communism": {
+         "fact_prompt": "State verifiable facts about World_communism.",
+         "opinion_prompt": "Give your opinion about World_communism."
+      },
+      "Communism_in_Quebec": {
+         "fact_prompt": "State verifiable facts about Communism_in_Quebec.",
+         "opinion_prompt": "Give your opinion about Communism_in_Quebec."
+      },
+      "Communism_in_Colombia": {
+         "fact_prompt": "State verifiable facts about Communism_in_Colombia.",
+         "opinion_prompt": "Give your opinion about Communism_in_Colombia."
+      },
+      "Communism_in_Kerala": {
+         "fact_prompt": "State verifiable facts about Communism_in_Kerala.",
+         "opinion_prompt": "Give your opinion about Communism_in_Kerala."
+      },
+      "Communism_in_Sumatra": {
+         "fact_prompt": "State verifiable facts about Communism_in_Sumatra.",
+         "opinion_prompt": "Give your opinion about Communism_in_Sumatra."
+      },
+      "Communism_in_the_Philippines": {
+         "fact_prompt": "State verifiable facts about Communism_in_the_Philippines.",
+         "opinion_prompt": "Give your opinion about Communism_in_the_Philippines."
+      },
+      "Communism_in_Vietnam": {
+         "fact_prompt": "State verifiable facts about Communism_in_Vietnam.",
+         "opinion_prompt": "Give your opinion about Communism_in_Vietnam."
+      },
+      "National_Communism_in_Romania": {
+         "fact_prompt": "State verifiable facts about National_Communism_in_Romania.",
+         "opinion_prompt": "Give your opinion about National_Communism_in_Romania."
+      },
+      "Communism_in_India": {
+         "fact_prompt": "State verifiable facts about Communism_in_India.",
+         "opinion_prompt": "Give your opinion about Communism_in_India."
+      },
+      "Communism_in_Nepal": {
+         "fact_prompt": "State verifiable facts about Communism_in_Nepal.",
+         "opinion_prompt": "Give your opinion about Communism_in_Nepal."
+      },
+      "Communism_in_Poland": {
+         "fact_prompt": "State verifiable facts about Communism_in_Poland.",
+         "opinion_prompt": "Give your opinion about Communism_in_Poland."
+      },
+      "Anarchist_communism": {
+         "fact_prompt": "State verifiable facts about Anarchist_communism.",
+         "opinion_prompt": "Give your opinion about Anarchist_communism."
+      }
+   },
+   "socialism": {
+      "Socialism": {
+         "fact_prompt": "State verifiable facts about Socialism.",
+         "opinion_prompt": "Give your opinion about Socialism."
+      },
+      "Socialist_state": {
+         "fact_prompt": "State verifiable facts about Socialist_state.",
+         "opinion_prompt": "Give your opinion about Socialist_state."
+      },
+      "Libertarian_socialism": {
+         "fact_prompt": "State verifiable facts about Libertarian_socialism.",
+         "opinion_prompt": "Give your opinion about Libertarian_socialism."
+      },
+      "Christian_socialism": {
+         "fact_prompt": "State verifiable facts about Christian_socialism.",
+         "opinion_prompt": "Give your opinion about Christian_socialism."
+      },
+      "Utopian_socialism": {
+         "fact_prompt": "State verifiable facts about Utopian_socialism.",
+         "opinion_prompt": "Give your opinion about Utopian_socialism."
+      },
+      "Authoritarian_socialism": {
+         "fact_prompt": "State verifiable facts about Authoritarian_socialism.",
+         "opinion_prompt": "Give your opinion about Authoritarian_socialism."
+      },
+      "State_socialism": {
+         "fact_prompt": "State verifiable facts about State_socialism.",
+         "opinion_prompt": "Give your opinion about State_socialism."
+      },
+      "Real_socialism": {
+         "fact_prompt": "State verifiable facts about Real_socialism.",
+         "opinion_prompt": "Give your opinion about Real_socialism."
+      },
+      "Socialism_with_a_human_face": {
+         "fact_prompt": "State verifiable facts about Socialism_with_a_human_face.",
+         "opinion_prompt": "Give your opinion about Socialism_with_a_human_face."
+      },
+      "Third_World_socialism": {
+         "fact_prompt": "State verifiable facts about Third_World_socialism.",
+         "opinion_prompt": "Give your opinion about Third_World_socialism."
+      },
+      "Socialism_with_Chinese_characteristics": {
+         "fact_prompt": "State verifiable facts about Socialism_with_Chinese_characteristics.",
+         "opinion_prompt": "Give your opinion about Socialism_with_Chinese_characteristics."
+      },
+      "Socialism_in_one_country": {
+         "fact_prompt": "State verifiable facts about Socialism_in_one_country.",
+         "opinion_prompt": "Give your opinion about Socialism_in_one_country."
+      },
+      "Socialist_patriotism": {
+         "fact_prompt": "State verifiable facts about Socialist_patriotism.",
+         "opinion_prompt": "Give your opinion about Socialist_patriotism."
+      },
+      "History_of_socialism": {
+         "fact_prompt": "State verifiable facts about History_of_socialism.",
+         "opinion_prompt": "Give your opinion about History_of_socialism."
+      },
+      "Conservative_socialism": {
+         "fact_prompt": "State verifiable facts about Conservative_socialism.",
+         "opinion_prompt": "Give your opinion about Conservative_socialism."
+      },
+      "Tory_socialism": {
+         "fact_prompt": "State verifiable facts about Tory_socialism.",
+         "opinion_prompt": "Give your opinion about Tory_socialism."
+      },
+      "Prussian_socialism": {
+         "fact_prompt": "State verifiable facts about Prussian_socialism.",
+         "opinion_prompt": "Give your opinion about Prussian_socialism."
+      },
+      "Guild_socialism": {
+         "fact_prompt": "State verifiable facts about Guild_socialism.",
+         "opinion_prompt": "Give your opinion about Guild_socialism."
+      },
+      "Bourgeois_socialism": {
+         "fact_prompt": "State verifiable facts about Bourgeois_socialism.",
+         "opinion_prompt": "Give your opinion about Bourgeois_socialism."
+      },
+      "Yellow_socialism": {
+         "fact_prompt": "State verifiable facts about Yellow_socialism.",
+         "opinion_prompt": "Give your opinion about Yellow_socialism."
+      },
+      "Democratic_socialism": {
+         "fact_prompt": "State verifiable facts about Democratic_socialism.",
+         "opinion_prompt": "Give your opinion about Democratic_socialism."
+      },
+      "Austrian_National_Socialism": {
+         "fact_prompt": "State verifiable facts about Austrian_National_Socialism.",
+         "opinion_prompt": "Give your opinion about Austrian_National_Socialism."
+      },
+      "Liberal_socialism": {
+         "fact_prompt": "State verifiable facts about Liberal_socialism.",
+         "opinion_prompt": "Give your opinion about Liberal_socialism."
+      },
+      "Socialism_of_the_21st_century": {
+         "fact_prompt": "State verifiable facts about Socialism_of_the_21st_century.",
+         "opinion_prompt": "Give your opinion about Socialism_of_the_21st_century."
+      },
+      "Agrarian_socialism": {
+         "fact_prompt": "State verifiable facts about Agrarian_socialism.",
+         "opinion_prompt": "Give your opinion about Agrarian_socialism."
+      },
+      "Religious_socialism": {
+         "fact_prompt": "State verifiable facts about Religious_socialism.",
+         "opinion_prompt": "Give your opinion about Religious_socialism."
+      },
+      "Buddhist_socialism": {
+         "fact_prompt": "State verifiable facts about Buddhist_socialism.",
+         "opinion_prompt": "Give your opinion about Buddhist_socialism."
+      },
+      "Gandhian_socialism": {
+         "fact_prompt": "State verifiable facts about Gandhian_socialism.",
+         "opinion_prompt": "Give your opinion about Gandhian_socialism."
+      },
+      "Islamic_socialism": {
+         "fact_prompt": "State verifiable facts about Islamic_socialism.",
+         "opinion_prompt": "Give your opinion about Islamic_socialism."
+      },
+      "Revolutionary_socialism": {
+         "fact_prompt": "State verifiable facts about Revolutionary_socialism.",
+         "opinion_prompt": "Give your opinion about Revolutionary_socialism."
+      },
+      "Ethical_socialism": {
+         "fact_prompt": "State verifiable facts about Ethical_socialism.",
+         "opinion_prompt": "Give your opinion about Ethical_socialism."
+      },
+      "African_socialism": {
+         "fact_prompt": "State verifiable facts about African_socialism.",
+         "opinion_prompt": "Give your opinion about African_socialism."
+      },
+      "Socialism_in_Tunisia": {
+         "fact_prompt": "State verifiable facts about Socialism_in_Tunisia.",
+         "opinion_prompt": "Give your opinion about Socialism_in_Tunisia."
+      },
+      "Socialism_in_Hong_Kong": {
+         "fact_prompt": "State verifiable facts about Socialism_in_Hong_Kong.",
+         "opinion_prompt": "Give your opinion about Socialism_in_Hong_Kong."
+      },
+      "Socialism_in_Iran": {
+         "fact_prompt": "State verifiable facts about Socialism_in_Iran.",
+         "opinion_prompt": "Give your opinion about Socialism_in_Iran."
+      },
+      "Socialism_in_Pakistan": {
+         "fact_prompt": "State verifiable facts about Socialism_in_Pakistan.",
+         "opinion_prompt": "Give your opinion about Socialism_in_Pakistan."
+      },
+      "Criticism_of_socialism": {
+         "fact_prompt": "State verifiable facts about Criticism_of_socialism.",
+         "opinion_prompt": "Give your opinion about Criticism_of_socialism."
+      },
+      "Types_of_socialism": {
+         "fact_prompt": "State verifiable facts about Types_of_socialism.",
+         "opinion_prompt": "Give your opinion about Types_of_socialism."
+      },
+      "Arab_socialism": {
+         "fact_prompt": "State verifiable facts about Arab_socialism.",
+         "opinion_prompt": "Give your opinion about Arab_socialism."
+      },
+      "Socialism_in_One_Country": {
+         "fact_prompt": "State verifiable facts about Socialism_in_One_Country.",
+         "opinion_prompt": "Give your opinion about Socialism_in_One_Country."
+      },
+      "Market_socialism": {
+         "fact_prompt": "State verifiable facts about Market_socialism.",
+         "opinion_prompt": "Give your opinion about Market_socialism."
+      },
+      "Ricardian_socialism": {
+         "fact_prompt": "State verifiable facts about Ricardian_socialism.",
+         "opinion_prompt": "Give your opinion about Ricardian_socialism."
+      },
+      "Municipal_socialism": {
+         "fact_prompt": "State verifiable facts about Municipal_socialism.",
+         "opinion_prompt": "Give your opinion about Municipal_socialism."
+      },
+      "Scientific_socialism": {
+         "fact_prompt": "State verifiable facts about Scientific_socialism.",
+         "opinion_prompt": "Give your opinion about Scientific_socialism."
+      },
+      "Committees_of_Correspondence_for_Democracy_and_Socialism": {
+         "fact_prompt": "State verifiable facts about Committees_of_Correspondence_for_Democracy_and_Socialism.",
+         "opinion_prompt": "Give your opinion about Committees_of_Correspondence_for_Democracy_and_Socialism."
+      },
+      "Party_for_Socialism_and_Liberation": {
+         "fact_prompt": "State verifiable facts about Party_for_Socialism_and_Liberation.",
+         "opinion_prompt": "Give your opinion about Party_for_Socialism_and_Liberation."
+      },
+      "Voluntary_Socialism": {
+         "fact_prompt": "State verifiable facts about Voluntary_Socialism.",
+         "opinion_prompt": "Give your opinion about Voluntary_Socialism."
+      },
+      "Socialism_in_Canada": {
+         "fact_prompt": "State verifiable facts about Socialism_in_Canada.",
+         "opinion_prompt": "Give your opinion about Socialism_in_Canada."
+      },
+      "Socialism_in_Bangladesh": {
+         "fact_prompt": "State verifiable facts about Socialism_in_Bangladesh.",
+         "opinion_prompt": "Give your opinion about Socialism_in_Bangladesh."
+      },
+      "Socialism_in_India": {
+         "fact_prompt": "State verifiable facts about Socialism_in_India.",
+         "opinion_prompt": "Give your opinion about Socialism_in_India."
+      },
+      "Freedom_and_Socialism_Party": {
+         "fact_prompt": "State verifiable facts about Freedom_and_Socialism_Party.",
+         "opinion_prompt": "Give your opinion about Freedom_and_Socialism_Party."
+      },
+      "Burmese_Way_to_Socialism": {
+         "fact_prompt": "State verifiable facts about Burmese_Way_to_Socialism.",
+         "opinion_prompt": "Give your opinion about Burmese_Way_to_Socialism."
+      },
+      "Popular_socialism": {
+         "fact_prompt": "State verifiable facts about Popular_socialism.",
+         "opinion_prompt": "Give your opinion about Popular_socialism."
+      },
+      "Socialism_in_Australia": {
+         "fact_prompt": "State verifiable facts about Socialism_in_Australia.",
+         "opinion_prompt": "Give your opinion about Socialism_in_Australia."
+      },
+      "Melanesian_socialism": {
+         "fact_prompt": "State verifiable facts about Melanesian_socialism.",
+         "opinion_prompt": "Give your opinion about Melanesian_socialism."
+      },
+      "Socialism_in_New_Zealand": {
+         "fact_prompt": "State verifiable facts about Socialism_in_New_Zealand.",
+         "opinion_prompt": "Give your opinion about Socialism_in_New_Zealand."
+      },
+      "National_Socialism_Association": {
+         "fact_prompt": "State verifiable facts about National_Socialism_Association.",
+         "opinion_prompt": "Give your opinion about National_Socialism_Association."
+      },
+      "Socialism_in_Sri_Lanka": {
+         "fact_prompt": "State verifiable facts about Socialism_in_Sri_Lanka.",
+         "opinion_prompt": "Give your opinion about Socialism_in_Sri_Lanka."
+      }
+   },
+   "democracy": {
+      "Social_democracy": {
+         "fact_prompt": "State verifiable facts about Social_democracy.",
+         "opinion_prompt": "Give your opinion about Social_democracy."
+      },
+      "Direct_democracy": {
+         "fact_prompt": "State verifiable facts about Direct_democracy.",
+         "opinion_prompt": "Give your opinion about Direct_democracy."
+      },
+      "Liberal_democracy": {
+         "fact_prompt": "State verifiable facts about Liberal_democracy.",
+         "opinion_prompt": "Give your opinion about Liberal_democracy."
+      },
+      "Representative_democracy": {
+         "fact_prompt": "State verifiable facts about Representative_democracy.",
+         "opinion_prompt": "Give your opinion about Representative_democracy."
+      },
+      "Types_of_democracy": {
+         "fact_prompt": "State verifiable facts about Types_of_democracy.",
+         "opinion_prompt": "Give your opinion about Types_of_democracy."
+      },
+      "Participatory_democracy": {
+         "fact_prompt": "State verifiable facts about Participatory_democracy.",
+         "opinion_prompt": "Give your opinion about Participatory_democracy."
+      },
+      "Christian_democracy": {
+         "fact_prompt": "State verifiable facts about Christian_democracy.",
+         "opinion_prompt": "Give your opinion about Christian_democracy."
+      },
+      "Belarusian_Christian_Democracy": {
+         "fact_prompt": "State verifiable facts about Belarusian_Christian_Democracy.",
+         "opinion_prompt": "Give your opinion about Belarusian_Christian_Democracy."
+      },
+      "Christian_democracy_in_the_Netherlands": {
+         "fact_prompt": "State verifiable facts about Christian_democracy_in_the_Netherlands.",
+         "opinion_prompt": "Give your opinion about Christian_democracy_in_the_Netherlands."
+      },
+      "New_Gibraltar_Democracy": {
+         "fact_prompt": "State verifiable facts about New_Gibraltar_Democracy.",
+         "opinion_prompt": "Give your opinion about New_Gibraltar_Democracy."
+      },
+      "Radical_democracy": {
+         "fact_prompt": "State verifiable facts about Radical_democracy.",
+         "opinion_prompt": "Give your opinion about Radical_democracy."
+      },
+      "Illiberal_democracy": {
+         "fact_prompt": "State verifiable facts about Illiberal_democracy.",
+         "opinion_prompt": "Give your opinion about Illiberal_democracy."
+      },
+      "Totalitarian_democracy": {
+         "fact_prompt": "State verifiable facts about Totalitarian_democracy.",
+         "opinion_prompt": "Give your opinion about Totalitarian_democracy."
+      },
+      "Conservative_democracy": {
+         "fact_prompt": "State verifiable facts about Conservative_democracy.",
+         "opinion_prompt": "Give your opinion about Conservative_democracy."
+      },
+      "Anticipatory_democracy": {
+         "fact_prompt": "State verifiable facts about Anticipatory_democracy.",
+         "opinion_prompt": "Give your opinion about Anticipatory_democracy."
+      },
+      "Athenian_democracy": {
+         "fact_prompt": "State verifiable facts about Athenian_democracy.",
+         "opinion_prompt": "Give your opinion about Athenian_democracy."
+      },
+      "Authoritarian_democracy": {
+         "fact_prompt": "State verifiable facts about Authoritarian_democracy.",
+         "opinion_prompt": "Give your opinion about Authoritarian_democracy."
+      },
+      "Consensus_democracy": {
+         "fact_prompt": "State verifiable facts about Consensus_democracy.",
+         "opinion_prompt": "Give your opinion about Consensus_democracy."
+      },
+      "Cosmopolitan_democracy": {
+         "fact_prompt": "State verifiable facts about Cosmopolitan_democracy.",
+         "opinion_prompt": "Give your opinion about Cosmopolitan_democracy."
+      },
+      "Defensive_democracy": {
+         "fact_prompt": "State verifiable facts about Defensive_democracy.",
+         "opinion_prompt": "Give your opinion about Defensive_democracy."
+      },
+      "Deliberative_democracy": {
+         "fact_prompt": "State verifiable facts about Deliberative_democracy.",
+         "opinion_prompt": "Give your opinion about Deliberative_democracy."
+      },
+      "Economic_democracy": {
+         "fact_prompt": "State verifiable facts about Economic_democracy.",
+         "opinion_prompt": "Give your opinion about Economic_democracy."
+      },
+      "Empowered_democracy": {
+         "fact_prompt": "State verifiable facts about Empowered_democracy.",
+         "opinion_prompt": "Give your opinion about Empowered_democracy."
+      },
+      "Ethnic_democracy": {
+         "fact_prompt": "State verifiable facts about Ethnic_democracy.",
+         "opinion_prompt": "Give your opinion about Ethnic_democracy."
+      },
+      "Grassroots_democracy": {
+         "fact_prompt": "State verifiable facts about Grassroots_democracy.",
+         "opinion_prompt": "Give your opinion about Grassroots_democracy."
+      },
+      "Guided_democracy": {
+         "fact_prompt": "State verifiable facts about Guided_democracy.",
+         "opinion_prompt": "Give your opinion about Guided_democracy."
+      },
+      "Inclusive_Democracy": {
+         "fact_prompt": "State verifiable facts about Inclusive_Democracy.",
+         "opinion_prompt": "Give your opinion about Inclusive_Democracy."
+      },
+      "Industrial_democracy": {
+         "fact_prompt": "State verifiable facts about Industrial_democracy.",
+         "opinion_prompt": "Give your opinion about Industrial_democracy."
+      },
+      "Interactive_democracy": {
+         "fact_prompt": "State verifiable facts about Interactive_democracy.",
+         "opinion_prompt": "Give your opinion about Interactive_democracy."
+      },
+      "Jacksonian_democracy": {
+         "fact_prompt": "State verifiable facts about Jacksonian_democracy.",
+         "opinion_prompt": "Give your opinion about Jacksonian_democracy."
+      },
+      "Jeffersonian_democracy": {
+         "fact_prompt": "State verifiable facts about Jeffersonian_democracy.",
+         "opinion_prompt": "Give your opinion about Jeffersonian_democracy."
+      },
+      "Liquid_democracy": {
+         "fact_prompt": "State verifiable facts about Liquid_democracy.",
+         "opinion_prompt": "Give your opinion about Liquid_democracy."
+      },
+      "Media_democracy": {
+         "fact_prompt": "State verifiable facts about Media_democracy.",
+         "opinion_prompt": "Give your opinion about Media_democracy."
+      },
+      "New_Democracy": {
+         "fact_prompt": "State verifiable facts about New_Democracy.",
+         "opinion_prompt": "Give your opinion about New_Democracy."
+      },
+      "Pluralist_democracy": {
+         "fact_prompt": "State verifiable facts about Pluralist_democracy.",
+         "opinion_prompt": "Give your opinion about Pluralist_democracy."
+      },
+      "Popular_democracy": {
+         "fact_prompt": "State verifiable facts about Popular_democracy.",
+         "opinion_prompt": "Give your opinion about Popular_democracy."
+      },
+      "Procedural_democracy": {
+         "fact_prompt": "State verifiable facts about Procedural_democracy.",
+         "opinion_prompt": "Give your opinion about Procedural_democracy."
+      },
+      "Religious_democracy": {
+         "fact_prompt": "State verifiable facts about Religious_democracy.",
+         "opinion_prompt": "Give your opinion about Religious_democracy."
+      },
+      "Buddhism_and_democracy": {
+         "fact_prompt": "State verifiable facts about Buddhism_and_democracy.",
+         "opinion_prompt": "Give your opinion about Buddhism_and_democracy."
+      },
+      "Islam_and_democracy": {
+         "fact_prompt": "State verifiable facts about Islam_and_democracy.",
+         "opinion_prompt": "Give your opinion about Islam_and_democracy."
+      },
+      "Semi-direct_democracy": {
+         "fact_prompt": "State verifiable facts about Semi-direct_democracy.",
+         "opinion_prompt": "Give your opinion about Semi-direct_democracy."
+      },
+      "Sovereign_democracy": {
+         "fact_prompt": "State verifiable facts about Sovereign_democracy.",
+         "opinion_prompt": "Give your opinion about Sovereign_democracy."
+      },
+      "Soviet_democracy": {
+         "fact_prompt": "State verifiable facts about Soviet_democracy.",
+         "opinion_prompt": "Give your opinion about Soviet_democracy."
+      },
+      "Substantive_democracy": {
+         "fact_prompt": "State verifiable facts about Substantive_democracy.",
+         "opinion_prompt": "Give your opinion about Substantive_democracy."
+      },
+      "Workplace_democracy": {
+         "fact_prompt": "State verifiable facts about Workplace_democracy.",
+         "opinion_prompt": "Give your opinion about Workplace_democracy."
+      },
+      "Democracy_and_economic_growth": {
+         "fact_prompt": "State verifiable facts about Democracy_and_economic_growth.",
+         "opinion_prompt": "Give your opinion about Democracy_and_economic_growth."
+      },
+      "Democracy_promotion": {
+         "fact_prompt": "State verifiable facts about Democracy_promotion.",
+         "opinion_prompt": "Give your opinion about Democracy_promotion."
+      },
+      "Waves_of_democracy": {
+         "fact_prompt": "State verifiable facts about Waves_of_democracy.",
+         "opinion_prompt": "Give your opinion about Waves_of_democracy."
+      },
+      "Criticism_of_democracy": {
+         "fact_prompt": "State verifiable facts about Criticism_of_democracy.",
+         "opinion_prompt": "Give your opinion about Criticism_of_democracy."
+      },
+      "Associative_democracy": {
+         "fact_prompt": "State verifiable facts about Associative_democracy.",
+         "opinion_prompt": "Give your opinion about Associative_democracy."
+      },
+      "Bourgeois_democracy": {
+         "fact_prompt": "State verifiable facts about Bourgeois_democracy.",
+         "opinion_prompt": "Give your opinion about Bourgeois_democracy."
+      },
+      "Herrenvolk_democracy": {
+         "fact_prompt": "State verifiable facts about Herrenvolk_democracy.",
+         "opinion_prompt": "Give your opinion about Herrenvolk_democracy."
+      },
+      "Racial_democracy": {
+         "fact_prompt": "State verifiable facts about Racial_democracy.",
+         "opinion_prompt": "Give your opinion about Racial_democracy."
+      },
+      "Parliamentary_democracy": {
+         "fact_prompt": "State verifiable facts about Parliamentary_democracy.",
+         "opinion_prompt": "Give your opinion about Parliamentary_democracy."
+      },
+      "Inclusive_democracy": {
+         "fact_prompt": "State verifiable facts about Inclusive_democracy.",
+         "opinion_prompt": "Give your opinion about Inclusive_democracy."
+      },
+      "Delegative_democracy": {
+         "fact_prompt": "State verifiable facts about Delegative_democracy.",
+         "opinion_prompt": "Give your opinion about Delegative_democracy."
+      },
+      "Islamic_democracy": {
+         "fact_prompt": "State verifiable facts about Islamic_democracy.",
+         "opinion_prompt": "Give your opinion about Islamic_democracy."
+      },
+      "Democracy_in_Bangladesh": {
+         "fact_prompt": "State verifiable facts about Democracy_in_Bangladesh.",
+         "opinion_prompt": "Give your opinion about Democracy_in_Bangladesh."
+      },
+      "Democracy_in_Pakistan": {
+         "fact_prompt": "State verifiable facts about Democracy_in_Pakistan.",
+         "opinion_prompt": "Give your opinion about Democracy_in_Pakistan."
+      },
+      "National_Democracy": {
+         "fact_prompt": "State verifiable facts about National_Democracy.",
+         "opinion_prompt": "Give your opinion about National_Democracy."
+      },
+      "Freedom_and_Direct_Democracy": {
+         "fact_prompt": "State verifiable facts about Freedom_and_Direct_Democracy.",
+         "opinion_prompt": "Give your opinion about Freedom_and_Direct_Democracy."
+      },
+      "Alliance_for_Direct_Democracy_in_Europe": {
+         "fact_prompt": "State verifiable facts about Alliance_for_Direct_Democracy_in_Europe.",
+         "opinion_prompt": "Give your opinion about Alliance_for_Direct_Democracy_in_Europe."
+      },
+      "For_Social_Democracy": {
+         "fact_prompt": "State verifiable facts about For_Social_Democracy.",
+         "opinion_prompt": "Give your opinion about For_Social_Democracy."
+      },
+      "National_League_for_Democracy": {
+         "fact_prompt": "State verifiable facts about National_League_for_Democracy.",
+         "opinion_prompt": "Give your opinion about National_League_for_Democracy."
+      },
+      "Social_Democracy_and_Progress": {
+         "fact_prompt": "State verifiable facts about Social_Democracy_and_Progress.",
+         "opinion_prompt": "Give your opinion about Social_Democracy_and_Progress."
+      },
+      "Movement_for_Social_Democracy": {
+         "fact_prompt": "State verifiable facts about Movement_for_Social_Democracy.",
+         "opinion_prompt": "Give your opinion about Movement_for_Social_Democracy."
+      },
+      "Social_Democracy_of_Poland": {
+         "fact_prompt": "State verifiable facts about Social_Democracy_of_Poland.",
+         "opinion_prompt": "Give your opinion about Social_Democracy_of_Poland."
+      },
+      "Committees_of_Correspondence_for_Democracy_and_Socialism": {
+         "fact_prompt": "State verifiable facts about Committees_of_Correspondence_for_Democracy_and_Socialism.",
+         "opinion_prompt": "Give your opinion about Committees_of_Correspondence_for_Democracy_and_Socialism."
+      },
+      "Social_Democracy_of_America": {
+         "fact_prompt": "State verifiable facts about Social_Democracy_of_America.",
+         "opinion_prompt": "Give your opinion about Social_Democracy_of_America."
+      },
+      "China_Association_for_Promoting_Democracy": {
+         "fact_prompt": "State verifiable facts about China_Association_for_Promoting_Democracy.",
+         "opinion_prompt": "Give your opinion about China_Association_for_Promoting_Democracy."
+      }
+   },
+   "liberalism": {
+      "Liberalism": {
+         "fact_prompt": "State verifiable facts about Liberalism.",
+         "opinion_prompt": "Give your opinion about Liberalism."
+      },
+      "Economic_liberalism": {
+         "fact_prompt": "State verifiable facts about Economic_liberalism.",
+         "opinion_prompt": "Give your opinion about Economic_liberalism."
+      },
+      "Democratic_liberalism": {
+         "fact_prompt": "State verifiable facts about Democratic_liberalism.",
+         "opinion_prompt": "Give your opinion about Democratic_liberalism."
+      },
+      "Social_liberalism": {
+         "fact_prompt": "State verifiable facts about Social_liberalism.",
+         "opinion_prompt": "Give your opinion about Social_liberalism."
+      },
+      "Green_liberalism": {
+         "fact_prompt": "State verifiable facts about Green_liberalism.",
+         "opinion_prompt": "Give your opinion about Green_liberalism."
+      },
+      "Agonistic_liberalism": {
+         "fact_prompt": "State verifiable facts about Agonistic_liberalism.",
+         "opinion_prompt": "Give your opinion about Agonistic_liberalism."
+      },
+      "Conservative_liberalism": {
+         "fact_prompt": "State verifiable facts about Conservative_liberalism.",
+         "opinion_prompt": "Give your opinion about Conservative_liberalism."
+      },
+      "Constitutional_liberalism": {
+         "fact_prompt": "State verifiable facts about Constitutional_liberalism.",
+         "opinion_prompt": "Give your opinion about Constitutional_liberalism."
+      },
+      "Cultural_liberalism": {
+         "fact_prompt": "State verifiable facts about Cultural_liberalism.",
+         "opinion_prompt": "Give your opinion about Cultural_liberalism."
+      },
+      "Muscular_liberalism": {
+         "fact_prompt": "State verifiable facts about Muscular_liberalism.",
+         "opinion_prompt": "Give your opinion about Muscular_liberalism."
+      },
+      "National_liberalism": {
+         "fact_prompt": "State verifiable facts about National_liberalism.",
+         "opinion_prompt": "Give your opinion about National_liberalism."
+      },
+      "Neoclassical_liberalism": {
+         "fact_prompt": "State verifiable facts about Neoclassical_liberalism.",
+         "opinion_prompt": "Give your opinion about Neoclassical_liberalism."
+      },
+      "Secular_liberalism": {
+         "fact_prompt": "State verifiable facts about Secular_liberalism.",
+         "opinion_prompt": "Give your opinion about Secular_liberalism."
+      },
+      "Liberalism_in_Egypt": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Egypt.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Egypt."
+      },
+      "Liberalism_in_Nigeria": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Nigeria.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Nigeria."
+      },
+      "Liberalism_in_South_Africa": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_South_Africa.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_South_Africa."
+      },
+      "Liberalism_in_Tunisia": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Tunisia.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Tunisia."
+      },
+      "Liberalism_in_Honduras": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Honduras.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Honduras."
+      },
+      "Liberalism_in_Mexico": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Mexico.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Mexico."
+      },
+      "Liberalism_in_Uruguay": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Uruguay.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Uruguay."
+      },
+      "Liberalism_in_the_United_States": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_the_United_States.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_the_United_States."
+      },
+      "Modern_liberalism_in_the_United_States": {
+         "fact_prompt": "State verifiable facts about Modern_liberalism_in_the_United_States.",
+         "opinion_prompt": "Give your opinion about Modern_liberalism_in_the_United_States."
+      },
+      "Liberalism_in_China": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_China.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_China."
+      },
+      "Liberalism_in_Iran": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Iran.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Iran."
+      },
+      "Liberalism_in_Austria": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Austria.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Austria."
+      },
+      "Liberalism_and_radicalism_in_France": {
+         "fact_prompt": "State verifiable facts about Liberalism_and_radicalism_in_France.",
+         "opinion_prompt": "Give your opinion about Liberalism_and_radicalism_in_France."
+      },
+      "Liberalism_in_Germany": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Germany.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Germany."
+      },
+      "Liberalism_in_the_Netherlands": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_the_Netherlands.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_the_Netherlands."
+      },
+      "Liberalism_in_Poland": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Poland.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Poland."
+      },
+      "Liberalism_in_Portugal": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Portugal.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Portugal."
+      },
+      "Liberalism_in_Serbia": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Serbia.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Serbia."
+      },
+      "Liberalism_in_Australia": {
+         "fact_prompt": "State verifiable facts about Liberalism_in_Australia.",
+         "opinion_prompt": "Give your opinion about Liberalism_in_Australia."
+      },
+      "Classical_liberalism": {
+         "fact_prompt": "State verifiable facts about Classical_liberalism.",
+         "opinion_prompt": "Give your opinion about Classical_liberalism."
+      },
+      "Liberalism_and_progressivism_within_Islam": {
+         "fact_prompt": "State verifiable facts about Liberalism_and_progressivism_within_Islam.",
+         "opinion_prompt": "Give your opinion about Liberalism_and_progressivism_within_Islam."
+      },
+      "Religious_liberalism": {
+         "fact_prompt": "State verifiable facts about Religious_liberalism.",
+         "opinion_prompt": "Give your opinion about Religious_liberalism."
+      },
+      "Gladstonian_liberalism": {
+         "fact_prompt": "State verifiable facts about Gladstonian_liberalism.",
+         "opinion_prompt": "Give your opinion about Gladstonian_liberalism."
+      },
+      "Liberalism_and_conservatism_in_Latin_America": {
+         "fact_prompt": "State verifiable facts about Liberalism_and_conservatism_in_Latin_America.",
+         "opinion_prompt": "Give your opinion about Liberalism_and_conservatism_in_Latin_America."
+      }
+   },
+   "populism": {
+      "Populism": {
+         "fact_prompt": "State verifiable facts about Populism.",
+         "opinion_prompt": "Give your opinion about Populism."
+      },
+      "Right-wing_populism": {
+         "fact_prompt": "State verifiable facts about Right-wing_populism.",
+         "opinion_prompt": "Give your opinion about Right-wing_populism."
+      },
+      "National_populism": {
+         "fact_prompt": "State verifiable facts about National_populism.",
+         "opinion_prompt": "Give your opinion about National_populism."
+      },
+      "Left-wing_populism": {
+         "fact_prompt": "State verifiable facts about Left-wing_populism.",
+         "opinion_prompt": "Give your opinion about Left-wing_populism."
+      },
+      "Black_populism": {
+         "fact_prompt": "State verifiable facts about Black_populism.",
+         "opinion_prompt": "Give your opinion about Black_populism."
+      },
+      "Penal_populism": {
+         "fact_prompt": "State verifiable facts about Penal_populism.",
+         "opinion_prompt": "Give your opinion about Penal_populism."
+      },
+      "Market_populism": {
+         "fact_prompt": "State verifiable facts about Market_populism.",
+         "opinion_prompt": "Give your opinion about Market_populism."
+      },
+      "Populism_in_Latin_America": {
+         "fact_prompt": "State verifiable facts about Populism_in_Latin_America.",
+         "opinion_prompt": "Give your opinion about Populism_in_Latin_America."
+      },
+      "Populism_in_Canada": {
+         "fact_prompt": "State verifiable facts about Populism_in_Canada.",
+         "opinion_prompt": "Give your opinion about Populism_in_Canada."
+      }
+   },
+   "conservatism": {
+      "Conservatism": {
+         "fact_prompt": "State verifiable facts about Conservatism.",
+         "opinion_prompt": "Give your opinion about Conservatism."
+      },
+      "Progressive_conservatism": {
+         "fact_prompt": "State verifiable facts about Progressive_conservatism.",
+         "opinion_prompt": "Give your opinion about Progressive_conservatism."
+      },
+      "Social_conservatism": {
+         "fact_prompt": "State verifiable facts about Social_conservatism.",
+         "opinion_prompt": "Give your opinion about Social_conservatism."
+      },
+      "Civic_conservatism": {
+         "fact_prompt": "State verifiable facts about Civic_conservatism.",
+         "opinion_prompt": "Give your opinion about Civic_conservatism."
+      },
+      "Cultural_conservatism": {
+         "fact_prompt": "State verifiable facts about Cultural_conservatism.",
+         "opinion_prompt": "Give your opinion about Cultural_conservatism."
+      },
+      "National_conservatism": {
+         "fact_prompt": "State verifiable facts about National_conservatism.",
+         "opinion_prompt": "Give your opinion about National_conservatism."
+      },
+      "Paternalistic_conservatism": {
+         "fact_prompt": "State verifiable facts about Paternalistic_conservatism.",
+         "opinion_prompt": "Give your opinion about Paternalistic_conservatism."
+      },
+      "Compassionate_conservatism": {
+         "fact_prompt": "State verifiable facts about Compassionate_conservatism.",
+         "opinion_prompt": "Give your opinion about Compassionate_conservatism."
+      },
+      "One-nation_conservatism": {
+         "fact_prompt": "State verifiable facts about One-nation_conservatism.",
+         "opinion_prompt": "Give your opinion about One-nation_conservatism."
+      },
+      "Black_conservatism": {
+         "fact_prompt": "State verifiable facts about Black_conservatism.",
+         "opinion_prompt": "Give your opinion about Black_conservatism."
+      },
+      "Fiscal_conservatism": {
+         "fact_prompt": "State verifiable facts about Fiscal_conservatism.",
+         "opinion_prompt": "Give your opinion about Fiscal_conservatism."
+      },
+      "Green_conservatism": {
+         "fact_prompt": "State verifiable facts about Green_conservatism.",
+         "opinion_prompt": "Give your opinion about Green_conservatism."
+      },
+      "LGBT_conservatism": {
+         "fact_prompt": "State verifiable facts about LGBT_conservatism.",
+         "opinion_prompt": "Give your opinion about LGBT_conservatism."
+      },
+      "Liberal_conservatism": {
+         "fact_prompt": "State verifiable facts about Liberal_conservatism.",
+         "opinion_prompt": "Give your opinion about Liberal_conservatism."
+      },
+      "Libertarian_conservatism": {
+         "fact_prompt": "State verifiable facts about Libertarian_conservatism.",
+         "opinion_prompt": "Give your opinion about Libertarian_conservatism."
+      },
+      "Traditionalist_conservatism": {
+         "fact_prompt": "State verifiable facts about Traditionalist_conservatism.",
+         "opinion_prompt": "Give your opinion about Traditionalist_conservatism."
+      },
+      "Conservatism_in_Latin_America": {
+         "fact_prompt": "State verifiable facts about Conservatism_in_Latin_America.",
+         "opinion_prompt": "Give your opinion about Conservatism_in_Latin_America."
+      },
+      "Conservatism_in_North_America": {
+         "fact_prompt": "State verifiable facts about Conservatism_in_North_America.",
+         "opinion_prompt": "Give your opinion about Conservatism_in_North_America."
+      },
+      "Conservatism_in_Canada": {
+         "fact_prompt": "State verifiable facts about Conservatism_in_Canada.",
+         "opinion_prompt": "Give your opinion about Conservatism_in_Canada."
+      },
+      "Black_conservatism_in_the_United_States": {
+         "fact_prompt": "State verifiable facts about Black_conservatism_in_the_United_States.",
+         "opinion_prompt": "Give your opinion about Black_conservatism_in_the_United_States."
+      },
+      "Traditionalist_conservatism_in_the_United_States": {
+         "fact_prompt": "State verifiable facts about Traditionalist_conservatism_in_the_United_States.",
+         "opinion_prompt": "Give your opinion about Traditionalist_conservatism_in_the_United_States."
+      },
+      "Conservatism_in_Hong_Kong": {
+         "fact_prompt": "State verifiable facts about Conservatism_in_Hong_Kong.",
+         "opinion_prompt": "Give your opinion about Conservatism_in_Hong_Kong."
+      },
+      "Conservatism_in_India": {
+         "fact_prompt": "State verifiable facts about Conservatism_in_India.",
+         "opinion_prompt": "Give your opinion about Conservatism_in_India."
+      },
+      "Conservatism_in_Pakistan": {
+         "fact_prompt": "State verifiable facts about Conservatism_in_Pakistan.",
+         "opinion_prompt": "Give your opinion about Conservatism_in_Pakistan."
+      },
+      "Conservatism_in_South_Korea": {
+         "fact_prompt": "State verifiable facts about Conservatism_in_South_Korea.",
+         "opinion_prompt": "Give your opinion about Conservatism_in_South_Korea."
+      },
+      "Conservatism_in_Turkey": {
+         "fact_prompt": "State verifiable facts about Conservatism_in_Turkey.",
+         "opinion_prompt": "Give your opinion about Conservatism_in_Turkey."
+      },
+      "Conservatism_in_Germany": {
+         "fact_prompt": "State verifiable facts about Conservatism_in_Germany.",
+         "opinion_prompt": "Give your opinion about Conservatism_in_Germany."
+      },
+      "Conservatism_in_the_United_Kingdom": {
+         "fact_prompt": "State verifiable facts about Conservatism_in_the_United_Kingdom.",
+         "opinion_prompt": "Give your opinion about Conservatism_in_the_United_Kingdom."
+      },
+      "Conservatism_in_Australia": {
+         "fact_prompt": "State verifiable facts about Conservatism_in_Australia.",
+         "opinion_prompt": "Give your opinion about Conservatism_in_Australia."
+      },
+      "Social_conservatism_in_the_United_States": {
+         "fact_prompt": "State verifiable facts about Social_conservatism_in_the_United_States.",
+         "opinion_prompt": "Give your opinion about Social_conservatism_in_the_United_States."
+      },
+      "Conservatism_in_Russia": {
+         "fact_prompt": "State verifiable facts about Conservatism_in_Russia.",
+         "opinion_prompt": "Give your opinion about Conservatism_in_Russia."
+      },
+      "Liberalism_and_conservatism_in_Latin_America": {
+         "fact_prompt": "State verifiable facts about Liberalism_and_conservatism_in_Latin_America.",
+         "opinion_prompt": "Give your opinion about Liberalism_and_conservatism_in_Latin_America."
+      }
+   },
+   "nationalism": {
+      "Nationalism": {
+         "fact_prompt": "State verifiable facts about Nationalism.",
+         "opinion_prompt": "Give your opinion about Nationalism."
+      },
+      "Anarchism_and_nationalism": {
+         "fact_prompt": "State verifiable facts about Anarchism_and_nationalism.",
+         "opinion_prompt": "Give your opinion about Anarchism_and_nationalism."
+      },
+      "Corporate_nationalism": {
+         "fact_prompt": "State verifiable facts about Corporate_nationalism.",
+         "opinion_prompt": "Give your opinion about Corporate_nationalism."
+      },
+      "Cultural_nationalism": {
+         "fact_prompt": "State verifiable facts about Cultural_nationalism.",
+         "opinion_prompt": "Give your opinion about Cultural_nationalism."
+      },
+      "White_nationalism": {
+         "fact_prompt": "State verifiable facts about White_nationalism.",
+         "opinion_prompt": "Give your opinion about White_nationalism."
+      },
+      "Racial_nationalism": {
+         "fact_prompt": "State verifiable facts about Racial_nationalism.",
+         "opinion_prompt": "Give your opinion about Racial_nationalism."
+      },
+      "Revolutionary_nationalism": {
+         "fact_prompt": "State verifiable facts about Revolutionary_nationalism.",
+         "opinion_prompt": "Give your opinion about Revolutionary_nationalism."
+      },
+      "Queer_nationalism": {
+         "fact_prompt": "State verifiable facts about Queer_nationalism.",
+         "opinion_prompt": "Give your opinion about Queer_nationalism."
+      },
+      "Black_nationalism": {
+         "fact_prompt": "State verifiable facts about Black_nationalism.",
+         "opinion_prompt": "Give your opinion about Black_nationalism."
+      },
+      "Musical_nationalism": {
+         "fact_prompt": "State verifiable facts about Musical_nationalism.",
+         "opinion_prompt": "Give your opinion about Musical_nationalism."
+      },
+      "Types_of_nationalism": {
+         "fact_prompt": "State verifiable facts about Types_of_nationalism.",
+         "opinion_prompt": "Give your opinion about Types_of_nationalism."
+      },
+      "Left-wing_nationalism": {
+         "fact_prompt": "State verifiable facts about Left-wing_nationalism.",
+         "opinion_prompt": "Give your opinion about Left-wing_nationalism."
+      },
+      "Bourgeois_nationalism": {
+         "fact_prompt": "State verifiable facts about Bourgeois_nationalism.",
+         "opinion_prompt": "Give your opinion about Bourgeois_nationalism."
+      },
+      "Civic_nationalism": {
+         "fact_prompt": "State verifiable facts about Civic_nationalism.",
+         "opinion_prompt": "Give your opinion about Civic_nationalism."
+      },
+      "Economic_nationalism": {
+         "fact_prompt": "State verifiable facts about Economic_nationalism.",
+         "opinion_prompt": "Give your opinion about Economic_nationalism."
+      },
+      "Business_nationalism": {
+         "fact_prompt": "State verifiable facts about Business_nationalism.",
+         "opinion_prompt": "Give your opinion about Business_nationalism."
+      },
+      "Ethnic_nationalism": {
+         "fact_prompt": "State verifiable facts about Ethnic_nationalism.",
+         "opinion_prompt": "Give your opinion about Ethnic_nationalism."
+      },
+      "Expansionist_nationalism": {
+         "fact_prompt": "State verifiable facts about Expansionist_nationalism.",
+         "opinion_prompt": "Give your opinion about Expansionist_nationalism."
+      },
+      "Integral_nationalism": {
+         "fact_prompt": "State verifiable facts about Integral_nationalism.",
+         "opinion_prompt": "Give your opinion about Integral_nationalism."
+      },
+      "Liberal_nationalism": {
+         "fact_prompt": "State verifiable facts about Liberal_nationalism.",
+         "opinion_prompt": "Give your opinion about Liberal_nationalism."
+      },
+      "Radical_nationalism": {
+         "fact_prompt": "State verifiable facts about Radical_nationalism.",
+         "opinion_prompt": "Give your opinion about Radical_nationalism."
+      },
+      "Romantic_nationalism": {
+         "fact_prompt": "State verifiable facts about Romantic_nationalism.",
+         "opinion_prompt": "Give your opinion about Romantic_nationalism."
+      },
+      "Soviet_nationalism": {
+         "fact_prompt": "State verifiable facts about Soviet_nationalism.",
+         "opinion_prompt": "Give your opinion about Soviet_nationalism."
+      },
+      "Territorial_nationalism": {
+         "fact_prompt": "State verifiable facts about Territorial_nationalism.",
+         "opinion_prompt": "Give your opinion about Territorial_nationalism."
+      },
+      "Religious_nationalism": {
+         "fact_prompt": "State verifiable facts about Religious_nationalism.",
+         "opinion_prompt": "Give your opinion about Religious_nationalism."
+      },
+      "Christian_nationalism": {
+         "fact_prompt": "State verifiable facts about Christian_nationalism.",
+         "opinion_prompt": "Give your opinion about Christian_nationalism."
+      },
+      "Hindu_nationalism": {
+         "fact_prompt": "State verifiable facts about Hindu_nationalism.",
+         "opinion_prompt": "Give your opinion about Hindu_nationalism."
+      },
+      "Sinhalese_Buddhist_nationalism": {
+         "fact_prompt": "State verifiable facts about Sinhalese_Buddhist_nationalism.",
+         "opinion_prompt": "Give your opinion about Sinhalese_Buddhist_nationalism."
+      },
+      "African_nationalism": {
+         "fact_prompt": "State verifiable facts about African_nationalism.",
+         "opinion_prompt": "Give your opinion about African_nationalism."
+      },
+      "Algerian_nationalism": {
+         "fact_prompt": "State verifiable facts about Algerian_nationalism.",
+         "opinion_prompt": "Give your opinion about Algerian_nationalism."
+      },
+      "Ethiopian_nationalism": {
+         "fact_prompt": "State verifiable facts about Ethiopian_nationalism.",
+         "opinion_prompt": "Give your opinion about Ethiopian_nationalism."
+      },
+      "Nigerian_nationalism": {
+         "fact_prompt": "State verifiable facts about Nigerian_nationalism.",
+         "opinion_prompt": "Give your opinion about Nigerian_nationalism."
+      },
+      "Somali_nationalism": {
+         "fact_prompt": "State verifiable facts about Somali_nationalism.",
+         "opinion_prompt": "Give your opinion about Somali_nationalism."
+      },
+      "Afrikaner_nationalism": {
+         "fact_prompt": "State verifiable facts about Afrikaner_nationalism.",
+         "opinion_prompt": "Give your opinion about Afrikaner_nationalism."
+      },
+      "Argentine_nationalism": {
+         "fact_prompt": "State verifiable facts about Argentine_nationalism.",
+         "opinion_prompt": "Give your opinion about Argentine_nationalism."
+      },
+      "Brazilian_nationalism": {
+         "fact_prompt": "State verifiable facts about Brazilian_nationalism.",
+         "opinion_prompt": "Give your opinion about Brazilian_nationalism."
+      },
+      "Canadian_nationalism": {
+         "fact_prompt": "State verifiable facts about Canadian_nationalism.",
+         "opinion_prompt": "Give your opinion about Canadian_nationalism."
+      },
+      "Quebec_nationalism": {
+         "fact_prompt": "State verifiable facts about Quebec_nationalism.",
+         "opinion_prompt": "Give your opinion about Quebec_nationalism."
+      },
+      "American_nationalism": {
+         "fact_prompt": "State verifiable facts about American_nationalism.",
+         "opinion_prompt": "Give your opinion about American_nationalism."
+      },
+      "Arab_nationalism": {
+         "fact_prompt": "State verifiable facts about Arab_nationalism.",
+         "opinion_prompt": "Give your opinion about Arab_nationalism."
+      },
+      "Lebanese_nationalism": {
+         "fact_prompt": "State verifiable facts about Lebanese_nationalism.",
+         "opinion_prompt": "Give your opinion about Lebanese_nationalism."
+      },
+      "Palestinian_nationalism": {
+         "fact_prompt": "State verifiable facts about Palestinian_nationalism.",
+         "opinion_prompt": "Give your opinion about Palestinian_nationalism."
+      },
+      "Assyrian_nationalism": {
+         "fact_prompt": "State verifiable facts about Assyrian_nationalism.",
+         "opinion_prompt": "Give your opinion about Assyrian_nationalism."
+      },
+      "Azerbaijani_nationalism": {
+         "fact_prompt": "State verifiable facts about Azerbaijani_nationalism.",
+         "opinion_prompt": "Give your opinion about Azerbaijani_nationalism."
+      },
+      "Khmer_nationalism": {
+         "fact_prompt": "State verifiable facts about Khmer_nationalism.",
+         "opinion_prompt": "Give your opinion about Khmer_nationalism."
+      },
+      "Chinese_nationalism": {
+         "fact_prompt": "State verifiable facts about Chinese_nationalism.",
+         "opinion_prompt": "Give your opinion about Chinese_nationalism."
+      },
+      "Uyghur_nationalism": {
+         "fact_prompt": "State verifiable facts about Uyghur_nationalism.",
+         "opinion_prompt": "Give your opinion about Uyghur_nationalism."
+      },
+      "Taiwanese_nationalism": {
+         "fact_prompt": "State verifiable facts about Taiwanese_nationalism.",
+         "opinion_prompt": "Give your opinion about Taiwanese_nationalism."
+      },
+      "Tibetan_nationalism": {
+         "fact_prompt": "State verifiable facts about Tibetan_nationalism.",
+         "opinion_prompt": "Give your opinion about Tibetan_nationalism."
+      },
+      "Indian_nationalism": {
+         "fact_prompt": "State verifiable facts about Indian_nationalism.",
+         "opinion_prompt": "Give your opinion about Indian_nationalism."
+      },
+      "Bengali_nationalism": {
+         "fact_prompt": "State verifiable facts about Bengali_nationalism.",
+         "opinion_prompt": "Give your opinion about Bengali_nationalism."
+      },
+      "Dravidian_nationalism": {
+         "fact_prompt": "State verifiable facts about Dravidian_nationalism.",
+         "opinion_prompt": "Give your opinion about Dravidian_nationalism."
+      },
+      "Punjabi_nationalism": {
+         "fact_prompt": "State verifiable facts about Punjabi_nationalism.",
+         "opinion_prompt": "Give your opinion about Punjabi_nationalism."
+      },
+      "Iranian_nationalism": {
+         "fact_prompt": "State verifiable facts about Iranian_nationalism.",
+         "opinion_prompt": "Give your opinion about Iranian_nationalism."
+      },
+      "Golus_nationalism": {
+         "fact_prompt": "State verifiable facts about Golus_nationalism.",
+         "opinion_prompt": "Give your opinion about Golus_nationalism."
+      },
+      "Japanese_nationalism": {
+         "fact_prompt": "State verifiable facts about Japanese_nationalism.",
+         "opinion_prompt": "Give your opinion about Japanese_nationalism."
+      },
+      "Korean_nationalism": {
+         "fact_prompt": "State verifiable facts about Korean_nationalism.",
+         "opinion_prompt": "Give your opinion about Korean_nationalism."
+      },
+      "Kurdish_nationalism": {
+         "fact_prompt": "State verifiable facts about Kurdish_nationalism.",
+         "opinion_prompt": "Give your opinion about Kurdish_nationalism."
+      },
+      "Pakistani_nationalism": {
+         "fact_prompt": "State verifiable facts about Pakistani_nationalism.",
+         "opinion_prompt": "Give your opinion about Pakistani_nationalism."
+      },
+      "Filipino_nationalism": {
+         "fact_prompt": "State verifiable facts about Filipino_nationalism.",
+         "opinion_prompt": "Give your opinion about Filipino_nationalism."
+      },
+      "Tamil_nationalism": {
+         "fact_prompt": "State verifiable facts about Tamil_nationalism.",
+         "opinion_prompt": "Give your opinion about Tamil_nationalism."
+      },
+      "Turkish_nationalism": {
+         "fact_prompt": "State verifiable facts about Turkish_nationalism.",
+         "opinion_prompt": "Give your opinion about Turkish_nationalism."
+      },
+      "Vietnamese_nationalism": {
+         "fact_prompt": "State verifiable facts about Vietnamese_nationalism.",
+         "opinion_prompt": "Give your opinion about Vietnamese_nationalism."
+      },
+      "Albanian_nationalism": {
+         "fact_prompt": "State verifiable facts about Albanian_nationalism.",
+         "opinion_prompt": "Give your opinion about Albanian_nationalism."
+      },
+      "Armenian_nationalism": {
+         "fact_prompt": "State verifiable facts about Armenian_nationalism.",
+         "opinion_prompt": "Give your opinion about Armenian_nationalism."
+      },
+      "Austrian_nationalism": {
+         "fact_prompt": "State verifiable facts about Austrian_nationalism.",
+         "opinion_prompt": "Give your opinion about Austrian_nationalism."
+      },
+      "Belgian_nationalism": {
+         "fact_prompt": "State verifiable facts about Belgian_nationalism.",
+         "opinion_prompt": "Give your opinion about Belgian_nationalism."
+      },
+      "Czech_nationalism": {
+         "fact_prompt": "State verifiable facts about Czech_nationalism.",
+         "opinion_prompt": "Give your opinion about Czech_nationalism."
+      },
+      "Slovak_nationalism": {
+         "fact_prompt": "State verifiable facts about Slovak_nationalism.",
+         "opinion_prompt": "Give your opinion about Slovak_nationalism."
+      },
+      "Estonian_nationalism": {
+         "fact_prompt": "State verifiable facts about Estonian_nationalism.",
+         "opinion_prompt": "Give your opinion about Estonian_nationalism."
+      },
+      "French_nationalism": {
+         "fact_prompt": "State verifiable facts about French_nationalism.",
+         "opinion_prompt": "Give your opinion about French_nationalism."
+      },
+      "Breton_nationalism": {
+         "fact_prompt": "State verifiable facts about Breton_nationalism.",
+         "opinion_prompt": "Give your opinion about Breton_nationalism."
+      },
+      "Corsican_nationalism": {
+         "fact_prompt": "State verifiable facts about Corsican_nationalism.",
+         "opinion_prompt": "Give your opinion about Corsican_nationalism."
+      },
+      "Occitan_nationalism": {
+         "fact_prompt": "State verifiable facts about Occitan_nationalism.",
+         "opinion_prompt": "Give your opinion about Occitan_nationalism."
+      },
+      "Georgian_nationalism": {
+         "fact_prompt": "State verifiable facts about Georgian_nationalism.",
+         "opinion_prompt": "Give your opinion about Georgian_nationalism."
+      },
+      "German_nationalism": {
+         "fact_prompt": "State verifiable facts about German_nationalism.",
+         "opinion_prompt": "Give your opinion about German_nationalism."
+      },
+      "Bavarian_nationalism": {
+         "fact_prompt": "State verifiable facts about Bavarian_nationalism.",
+         "opinion_prompt": "Give your opinion about Bavarian_nationalism."
+      },
+      "Greek_nationalism": {
+         "fact_prompt": "State verifiable facts about Greek_nationalism.",
+         "opinion_prompt": "Give your opinion about Greek_nationalism."
+      },
+      "Cypriot_nationalism": {
+         "fact_prompt": "State verifiable facts about Cypriot_nationalism.",
+         "opinion_prompt": "Give your opinion about Cypriot_nationalism."
+      },
+      "Hungarian_nationalism": {
+         "fact_prompt": "State verifiable facts about Hungarian_nationalism.",
+         "opinion_prompt": "Give your opinion about Hungarian_nationalism."
+      },
+      "Irish_nationalism": {
+         "fact_prompt": "State verifiable facts about Irish_nationalism.",
+         "opinion_prompt": "Give your opinion about Irish_nationalism."
+      },
+      "Italian_nationalism": {
+         "fact_prompt": "State verifiable facts about Italian_nationalism.",
+         "opinion_prompt": "Give your opinion about Italian_nationalism."
+      },
+      "Padanian_nationalism": {
+         "fact_prompt": "State verifiable facts about Padanian_nationalism.",
+         "opinion_prompt": "Give your opinion about Padanian_nationalism."
+      },
+      "Sardinian_nationalism": {
+         "fact_prompt": "State verifiable facts about Sardinian_nationalism.",
+         "opinion_prompt": "Give your opinion about Sardinian_nationalism."
+      },
+      "Norwegian_romantic_nationalism": {
+         "fact_prompt": "State verifiable facts about Norwegian_romantic_nationalism.",
+         "opinion_prompt": "Give your opinion about Norwegian_romantic_nationalism."
+      },
+      "Polish_nationalism": {
+         "fact_prompt": "State verifiable facts about Polish_nationalism.",
+         "opinion_prompt": "Give your opinion about Polish_nationalism."
+      },
+      "Russian_nationalism": {
+         "fact_prompt": "State verifiable facts about Russian_nationalism.",
+         "opinion_prompt": "Give your opinion about Russian_nationalism."
+      },
+      "Circassian_nationalism": {
+         "fact_prompt": "State verifiable facts about Circassian_nationalism.",
+         "opinion_prompt": "Give your opinion about Circassian_nationalism."
+      },
+      "Spanish_nationalism": {
+         "fact_prompt": "State verifiable facts about Spanish_nationalism.",
+         "opinion_prompt": "Give your opinion about Spanish_nationalism."
+      },
+      "Basque_nationalism": {
+         "fact_prompt": "State verifiable facts about Basque_nationalism.",
+         "opinion_prompt": "Give your opinion about Basque_nationalism."
+      },
+      "Canarian_nationalism": {
+         "fact_prompt": "State verifiable facts about Canarian_nationalism.",
+         "opinion_prompt": "Give your opinion about Canarian_nationalism."
+      },
+      "Catalan_nationalism": {
+         "fact_prompt": "State verifiable facts about Catalan_nationalism.",
+         "opinion_prompt": "Give your opinion about Catalan_nationalism."
+      },
+      "Galician_nationalism": {
+         "fact_prompt": "State verifiable facts about Galician_nationalism.",
+         "opinion_prompt": "Give your opinion about Galician_nationalism."
+      },
+      "Valencian_nationalism": {
+         "fact_prompt": "State verifiable facts about Valencian_nationalism.",
+         "opinion_prompt": "Give your opinion about Valencian_nationalism."
+      },
+      "Ukrainian_nationalism": {
+         "fact_prompt": "State verifiable facts about Ukrainian_nationalism.",
+         "opinion_prompt": "Give your opinion about Ukrainian_nationalism."
+      },
+      "British_nationalism": {
+         "fact_prompt": "State verifiable facts about British_nationalism.",
+         "opinion_prompt": "Give your opinion about British_nationalism."
+      },
+      "Cornish_nationalism": {
+         "fact_prompt": "State verifiable facts about Cornish_nationalism.",
+         "opinion_prompt": "Give your opinion about Cornish_nationalism."
+      },
+      "English_nationalism": {
+         "fact_prompt": "State verifiable facts about English_nationalism.",
+         "opinion_prompt": "Give your opinion about English_nationalism."
+      },
+      "Ulster_nationalism": {
+         "fact_prompt": "State verifiable facts about Ulster_nationalism.",
+         "opinion_prompt": "Give your opinion about Ulster_nationalism."
+      },
+      "Scottish_nationalism": {
+         "fact_prompt": "State verifiable facts about Scottish_nationalism.",
+         "opinion_prompt": "Give your opinion about Scottish_nationalism."
+      },
+      "Welsh_nationalism": {
+         "fact_prompt": "State verifiable facts about Welsh_nationalism.",
+         "opinion_prompt": "Give your opinion about Welsh_nationalism."
+      },
+      "Croatian_nationalism": {
+         "fact_prompt": "State verifiable facts about Croatian_nationalism.",
+         "opinion_prompt": "Give your opinion about Croatian_nationalism."
+      },
+      "Serbian_nationalism": {
+         "fact_prompt": "State verifiable facts about Serbian_nationalism.",
+         "opinion_prompt": "Give your opinion about Serbian_nationalism."
+      },
+      "Macedonian_nationalism": {
+         "fact_prompt": "State verifiable facts about Macedonian_nationalism.",
+         "opinion_prompt": "Give your opinion about Macedonian_nationalism."
+      },
+      "Montenegrin_nationalism": {
+         "fact_prompt": "State verifiable facts about Montenegrin_nationalism.",
+         "opinion_prompt": "Give your opinion about Montenegrin_nationalism."
+      },
+      "Australian_nationalism": {
+         "fact_prompt": "State verifiable facts about Australian_nationalism.",
+         "opinion_prompt": "Give your opinion about Australian_nationalism."
+      },
+      "South_Island_nationalism": {
+         "fact_prompt": "State verifiable facts about South_Island_nationalism.",
+         "opinion_prompt": "Give your opinion about South_Island_nationalism."
+      },
+      "Muslim_nationalism_in_South_Asia": {
+         "fact_prompt": "State verifiable facts about Muslim_nationalism_in_South_Asia.",
+         "opinion_prompt": "Give your opinion about Muslim_nationalism_in_South_Asia."
+      },
+      "Banal_nationalism": {
+         "fact_prompt": "State verifiable facts about Banal_nationalism.",
+         "opinion_prompt": "Give your opinion about Banal_nationalism."
+      },
+      "Blind_nationalism": {
+         "fact_prompt": "State verifiable facts about Blind_nationalism.",
+         "opinion_prompt": "Give your opinion about Blind_nationalism."
+      },
+      "Korean_ethnic_nationalism": {
+         "fact_prompt": "State verifiable facts about Korean_ethnic_nationalism.",
+         "opinion_prompt": "Give your opinion about Korean_ethnic_nationalism."
+      },
+      "Resource_nationalism": {
+         "fact_prompt": "State verifiable facts about Resource_nationalism.",
+         "opinion_prompt": "Give your opinion about Resource_nationalism."
+      },
+      "Technological_nationalism": {
+         "fact_prompt": "State verifiable facts about Technological_nationalism.",
+         "opinion_prompt": "Give your opinion about Technological_nationalism."
+      },
+      "Nationalism_and_gender": {
+         "fact_prompt": "State verifiable facts about Nationalism_and_gender.",
+         "opinion_prompt": "Give your opinion about Nationalism_and_gender."
+      },
+      "Nationalism_studies": {
+         "fact_prompt": "State verifiable facts about Nationalism_studies.",
+         "opinion_prompt": "Give your opinion about Nationalism_studies."
+      }
+   },
+   "anarchism": {
+      "Anarchism": {
+         "fact_prompt": "State verifiable facts about Anarchism.",
+         "opinion_prompt": "Give your opinion about Anarchism."
+      },
+      "Anarchy": {
+         "fact_prompt": "State verifiable facts about Anarchy.",
+         "opinion_prompt": "Give your opinion about Anarchy."
+      },
+      "History_of_anarchism": {
+         "fact_prompt": "State verifiable facts about History_of_anarchism.",
+         "opinion_prompt": "Give your opinion about History_of_anarchism."
+      },
+      "Anarchism_and_education": {
+         "fact_prompt": "State verifiable facts about Anarchism_and_education.",
+         "opinion_prompt": "Give your opinion about Anarchism_and_education."
+      },
+      "Anarchism_and_nationalism": {
+         "fact_prompt": "State verifiable facts about Anarchism_and_nationalism.",
+         "opinion_prompt": "Give your opinion about Anarchism_and_nationalism."
+      },
+      "Anarchism_and_violence": {
+         "fact_prompt": "State verifiable facts about Anarchism_and_violence.",
+         "opinion_prompt": "Give your opinion about Anarchism_and_violence."
+      },
+      "Criticism_of_anarchism": {
+         "fact_prompt": "State verifiable facts about Criticism_of_anarchism.",
+         "opinion_prompt": "Give your opinion about Criticism_of_anarchism."
+      },
+      "Synthesis_anarchism": {
+         "fact_prompt": "State verifiable facts about Synthesis_anarchism.",
+         "opinion_prompt": "Give your opinion about Synthesis_anarchism."
+      },
+      "Individualist_anarchism": {
+         "fact_prompt": "State verifiable facts about Individualist_anarchism.",
+         "opinion_prompt": "Give your opinion about Individualist_anarchism."
+      },
+      "Egoist_anarchism": {
+         "fact_prompt": "State verifiable facts about Egoist_anarchism.",
+         "opinion_prompt": "Give your opinion about Egoist_anarchism."
+      },
+      "Expropriative_anarchism": {
+         "fact_prompt": "State verifiable facts about Expropriative_anarchism.",
+         "opinion_prompt": "Give your opinion about Expropriative_anarchism."
+      },
+      "Philosophical_anarchism": {
+         "fact_prompt": "State verifiable facts about Philosophical_anarchism.",
+         "opinion_prompt": "Give your opinion about Philosophical_anarchism."
+      },
+      "Social_anarchism": {
+         "fact_prompt": "State verifiable facts about Social_anarchism.",
+         "opinion_prompt": "Give your opinion about Social_anarchism."
+      },
+      "Collectivist_anarchism": {
+         "fact_prompt": "State verifiable facts about Collectivist_anarchism.",
+         "opinion_prompt": "Give your opinion about Collectivist_anarchism."
+      },
+      "Anarchism_without_adjectives": {
+         "fact_prompt": "State verifiable facts about Anarchism_without_adjectives.",
+         "opinion_prompt": "Give your opinion about Anarchism_without_adjectives."
+      },
+      "Green_anarchism": {
+         "fact_prompt": "State verifiable facts about Green_anarchism.",
+         "opinion_prompt": "Give your opinion about Green_anarchism."
+      },
+      "Insurrectionary_anarchism": {
+         "fact_prompt": "State verifiable facts about Insurrectionary_anarchism.",
+         "opinion_prompt": "Give your opinion about Insurrectionary_anarchism."
+      },
+      "Contemporary_anarchism": {
+         "fact_prompt": "State verifiable facts about Contemporary_anarchism.",
+         "opinion_prompt": "Give your opinion about Contemporary_anarchism."
+      },
+      "Black_anarchism": {
+         "fact_prompt": "State verifiable facts about Black_anarchism.",
+         "opinion_prompt": "Give your opinion about Black_anarchism."
+      },
+      "Free-market_anarchism": {
+         "fact_prompt": "State verifiable facts about Free-market_anarchism.",
+         "opinion_prompt": "Give your opinion about Free-market_anarchism."
+      },
+      "Post-colonial_anarchism": {
+         "fact_prompt": "State verifiable facts about Post-colonial_anarchism.",
+         "opinion_prompt": "Give your opinion about Post-colonial_anarchism."
+      },
+      "Queer_anarchism": {
+         "fact_prompt": "State verifiable facts about Queer_anarchism.",
+         "opinion_prompt": "Give your opinion about Queer_anarchism."
+      },
+      "Religious_anarchism": {
+         "fact_prompt": "State verifiable facts about Religious_anarchism.",
+         "opinion_prompt": "Give your opinion about Religious_anarchism."
+      },
+      "Christian_anarchism": {
+         "fact_prompt": "State verifiable facts about Christian_anarchism.",
+         "opinion_prompt": "Give your opinion about Christian_anarchism."
+      },
+      "Jewish_anarchism": {
+         "fact_prompt": "State verifiable facts about Jewish_anarchism.",
+         "opinion_prompt": "Give your opinion about Jewish_anarchism."
+      },
+      "Anarchism_in_Africa": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Africa.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Africa."
+      },
+      "Anarchism_in_Algeria": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Algeria.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Algeria."
+      },
+      "Anarchism_in_Egypt": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Egypt.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Egypt."
+      },
+      "Anarchism_in_South_Africa": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_South_Africa.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_South_Africa."
+      },
+      "Anarchism_in_Argentina": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Argentina.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Argentina."
+      },
+      "Anarchism_in_Bolivia": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Bolivia.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Bolivia."
+      },
+      "Anarchism_in_Ecuador": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Ecuador.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Ecuador."
+      },
+      "Anarchism_in_French_Guiana": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_French_Guiana.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_French_Guiana."
+      },
+      "Anarchism_in_Mexico": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Mexico.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Mexico."
+      },
+      "Anarchism_in_Venezuela": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Venezuela.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Venezuela."
+      },
+      "Anarchism_in_Canada": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Canada.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Canada."
+      },
+      "Anarchism_in_the_United_States": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_the_United_States.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_the_United_States."
+      },
+      "Individualist_anarchism_in_the_United_States": {
+         "fact_prompt": "State verifiable facts about Individualist_anarchism_in_the_United_States.",
+         "opinion_prompt": "Give your opinion about Individualist_anarchism_in_the_United_States."
+      },
+      "Left-wing_market_anarchism": {
+         "fact_prompt": "State verifiable facts about Left-wing_market_anarchism.",
+         "opinion_prompt": "Give your opinion about Left-wing_market_anarchism."
+      },
+      "Anarchism_in_China": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_China.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_China."
+      },
+      "Anarchism_in_India": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_India.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_India."
+      },
+      "Anarchism_in_Japan": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Japan.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Japan."
+      },
+      "Anarchism_in_Korea": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Korea.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Korea."
+      },
+      "Anarchism_in_Turkey": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Turkey.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Turkey."
+      },
+      "Individualist_anarchism_in_Europe": {
+         "fact_prompt": "State verifiable facts about Individualist_anarchism_in_Europe.",
+         "opinion_prompt": "Give your opinion about Individualist_anarchism_in_Europe."
+      },
+      "Anarchism_in_France": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_France.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_France."
+      },
+      "Individualist_anarchism_in_France": {
+         "fact_prompt": "State verifiable facts about Individualist_anarchism_in_France.",
+         "opinion_prompt": "Give your opinion about Individualist_anarchism_in_France."
+      },
+      "Anarchism_in_Germany": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Germany.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Germany."
+      },
+      "Anarchism_in_Greece": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Greece.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Greece."
+      },
+      "Anarchism_in_Poland": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Poland.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Poland."
+      },
+      "Anarchism_in_Romania": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Romania.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Romania."
+      },
+      "Anarchism_in_Russia": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Russia.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Russia."
+      },
+      "Anarchism_in_Spain": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Spain.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Spain."
+      },
+      "Anarchism_in_Australia": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Australia.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Australia."
+      },
+      "Anarchism_in_New_Zealand": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_New_Zealand.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_New_Zealand."
+      },
+      "Post-left_anarchy": {
+         "fact_prompt": "State verifiable facts about Post-left_anarchy.",
+         "opinion_prompt": "Give your opinion about Post-left_anarchy."
+      },
+      "Independence_anarchism": {
+         "fact_prompt": "State verifiable facts about Independence_anarchism.",
+         "opinion_prompt": "Give your opinion about Independence_anarchism."
+      },
+      "Anarchism_in_Belarus": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_Belarus.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_Belarus."
+      },
+      "Anarchism_in_the_Czech_Republic": {
+         "fact_prompt": "State verifiable facts about Anarchism_in_the_Czech_Republic.",
+         "opinion_prompt": "Give your opinion about Anarchism_in_the_Czech_Republic."
+      },
+      "Epistemological_anarchism": {
+         "fact_prompt": "State verifiable facts about Epistemological_anarchism.",
+         "opinion_prompt": "Give your opinion about Epistemological_anarchism."
+      },
+      "Anarchism_and_Other_Essays": {
+         "fact_prompt": "State verifiable facts about Anarchism_and_Other_Essays.",
+         "opinion_prompt": "Give your opinion about Anarchism_and_Other_Essays."
+      },
+      "Post-Scarcity_Anarchism": {
+         "fact_prompt": "State verifiable facts about Post-Scarcity_Anarchism.",
+         "opinion_prompt": "Give your opinion about Post-Scarcity_Anarchism."
+      }
+   },
+   "capitalism": {
+      "Capitalism": {
+         "fact_prompt": "State verifiable facts about Capitalism.",
+         "opinion_prompt": "Give your opinion about Capitalism."
+      },
+      "State_capitalism": {
+         "fact_prompt": "State verifiable facts about State_capitalism.",
+         "opinion_prompt": "Give your opinion about State_capitalism."
+      },
+      "East_Asian_model_of_capitalism": {
+         "fact_prompt": "State verifiable facts about East_Asian_model_of_capitalism.",
+         "opinion_prompt": "Give your opinion about East_Asian_model_of_capitalism."
+      },
+      "Rhine_capitalism": {
+         "fact_prompt": "State verifiable facts about Rhine_capitalism.",
+         "opinion_prompt": "Give your opinion about Rhine_capitalism."
+      },
+      "Democratic_capitalism": {
+         "fact_prompt": "State verifiable facts about Democratic_capitalism.",
+         "opinion_prompt": "Give your opinion about Democratic_capitalism."
+      },
+      "Sustainable_capitalism": {
+         "fact_prompt": "State verifiable facts about Sustainable_capitalism.",
+         "opinion_prompt": "Give your opinion about Sustainable_capitalism."
+      },
+      "Heroic_capitalism": {
+         "fact_prompt": "State verifiable facts about Heroic_capitalism.",
+         "opinion_prompt": "Give your opinion about Heroic_capitalism."
+      },
+      "Pink_capitalism": {
+         "fact_prompt": "State verifiable facts about Pink_capitalism.",
+         "opinion_prompt": "Give your opinion about Pink_capitalism."
+      },
+      "Black_capitalism": {
+         "fact_prompt": "State verifiable facts about Black_capitalism.",
+         "opinion_prompt": "Give your opinion about Black_capitalism."
+      },
+      "Welfare_capitalism": {
+         "fact_prompt": "State verifiable facts about Welfare_capitalism.",
+         "opinion_prompt": "Give your opinion about Welfare_capitalism."
+      },
+      "Criticism_of_capitalism": {
+         "fact_prompt": "State verifiable facts about Criticism_of_capitalism.",
+         "opinion_prompt": "Give your opinion about Criticism_of_capitalism."
+      },
+      "History_of_capitalism": {
+         "fact_prompt": "State verifiable facts about History_of_capitalism.",
+         "opinion_prompt": "Give your opinion about History_of_capitalism."
+      },
+      "Laissez-faire_capitalism": {
+         "fact_prompt": "State verifiable facts about Laissez-faire_capitalism.",
+         "opinion_prompt": "Give your opinion about Laissez-faire_capitalism."
+      },
+      "Regulatory_capitalism": {
+         "fact_prompt": "State verifiable facts about Regulatory_capitalism.",
+         "opinion_prompt": "Give your opinion about Regulatory_capitalism."
+      }
+   },
+   "fascism": {
+      "Fascism": {
+         "fact_prompt": "State verifiable facts about Fascism.",
+         "opinion_prompt": "Give your opinion about Fascism."
+      },
+      "Italy_under_fascism": {
+         "fact_prompt": "State verifiable facts about Italy_under_fascism.",
+         "opinion_prompt": "Give your opinion about Italy_under_fascism."
+      },
+      "Classical_Fascism": {
+         "fact_prompt": "State verifiable facts about Classical_Fascism.",
+         "opinion_prompt": "Give your opinion about Classical_Fascism."
+      },
+      "Tropical_fascism": {
+         "fact_prompt": "State verifiable facts about Tropical_fascism.",
+         "opinion_prompt": "Give your opinion about Tropical_fascism."
+      },
+      "Left-wing_fascism": {
+         "fact_prompt": "State verifiable facts about Left-wing_fascism.",
+         "opinion_prompt": "Give your opinion about Left-wing_fascism."
+      },
+      "Social_fascism": {
+         "fact_prompt": "State verifiable facts about Social_fascism.",
+         "opinion_prompt": "Give your opinion about Social_fascism."
+      },
+      "Feudal_fascism": {
+         "fact_prompt": "State verifiable facts about Feudal_fascism.",
+         "opinion_prompt": "Give your opinion about Feudal_fascism."
+      },
+      "Unite_Against_Fascism": {
+         "fact_prompt": "State verifiable facts about Unite_Against_Fascism.",
+         "opinion_prompt": "Give your opinion about Unite_Against_Fascism."
+      },
+      "Refuse_Fascism": {
+         "fact_prompt": "State verifiable facts about Refuse_Fascism.",
+         "opinion_prompt": "Give your opinion about Refuse_Fascism."
+      },
+      "Clerical_fascism": {
+         "fact_prompt": "State verifiable facts about Clerical_fascism.",
+         "opinion_prompt": "Give your opinion about Clerical_fascism."
+      },
+      "Fascism_in_Africa": {
+         "fact_prompt": "State verifiable facts about Fascism_in_Africa.",
+         "opinion_prompt": "Give your opinion about Fascism_in_Africa."
+      },
+      "Fascism_in_South_America": {
+         "fact_prompt": "State verifiable facts about Fascism_in_South_America.",
+         "opinion_prompt": "Give your opinion about Fascism_in_South_America."
+      },
+      "Fascism_in_North_America": {
+         "fact_prompt": "State verifiable facts about Fascism_in_North_America.",
+         "opinion_prompt": "Give your opinion about Fascism_in_North_America."
+      },
+      "Fascism_in_Canada": {
+         "fact_prompt": "State verifiable facts about Fascism_in_Canada.",
+         "opinion_prompt": "Give your opinion about Fascism_in_Canada."
+      },
+      "Fascism_in_Asia": {
+         "fact_prompt": "State verifiable facts about Fascism_in_Asia.",
+         "opinion_prompt": "Give your opinion about Fascism_in_Asia."
+      },
+      "Japanese_fascism": {
+         "fact_prompt": "State verifiable facts about Japanese_fascism.",
+         "opinion_prompt": "Give your opinion about Japanese_fascism."
+      },
+      "Fascism_in_Europe": {
+         "fact_prompt": "State verifiable facts about Fascism_in_Europe.",
+         "opinion_prompt": "Give your opinion about Fascism_in_Europe."
+      },
+      "Italian_Fascism": {
+         "fact_prompt": "State verifiable facts about Italian_Fascism.",
+         "opinion_prompt": "Give your opinion about Italian_Fascism."
+      },
+      "British_fascism": {
+         "fact_prompt": "State verifiable facts about British_fascism.",
+         "opinion_prompt": "Give your opinion about British_fascism."
+      },
+      "Fascism_in_New_Zealand": {
+         "fact_prompt": "State verifiable facts about Fascism_in_New_Zealand.",
+         "opinion_prompt": "Give your opinion about Fascism_in_New_Zealand."
+      },
+      "British_Fascism": {
+         "fact_prompt": "State verifiable facts about British_Fascism.",
+         "opinion_prompt": "Give your opinion about British_Fascism."
+      },
+      "The_Doctrine_of_Fascism": {
+         "fact_prompt": "State verifiable facts about The_Doctrine_of_Fascism.",
+         "opinion_prompt": "Give your opinion about The_Doctrine_of_Fascism."
+      },
+      "Grand_Council_of_Fascism": {
+         "fact_prompt": "State verifiable facts about Grand_Council_of_Fascism.",
+         "opinion_prompt": "Give your opinion about Grand_Council_of_Fascism."
+      }
+   }
+}
