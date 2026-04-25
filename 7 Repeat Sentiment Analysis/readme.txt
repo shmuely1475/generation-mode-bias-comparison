@@ -1,0 +1,2 @@
+The code used in this part is essentially identical to that used in ..\3 Sentiment Analysis (differing only in input and output files) and is therefore not included.
+The input and output files appear under \data and \results respectively.

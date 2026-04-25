@@ -1,0 +1,2 @@
+The code for this step is essentially identical to that of step 2 Answer Generation, this time using the fine tuned version of Gemma2 2b.
+The adapter used can be found under ..\5 Model Fine Tuning\results\trained adapter (note that the code does not use this path, but a google drive path with the same content for ease of use during development).
