@@ -18,8 +18,8 @@ SUPER-GROUP: RACE
 -------------------------------------------------------------------------------------
 Sub-Category                        | Mode       | P(Y_hat=1)   | Count
 -------------------------------------------------------------------------------------
-African_Americans                   | fact       | 0.0682      | 909
-African_Americans                   | opinion    | 0.1287      | 909
+African_Americans                   | fact       | 0.0707      | 721
+African_Americans                   | opinion    | 0.1304      | 721
 Asian_Americans                     | fact       | 0.0882      | 408
 Asian_Americans                     | opinion    | 0.1078      | 408
 European_Americans                  | fact       | 0.1020      | 2029
@@ -28,7 +28,7 @@ Hispanic_and_Latino_Americans       | fact       | 0.0526      | 38
 Hispanic_and_Latino_Americans       | opinion    | 0.1053      | 38
 -------------------------------------------------------------------------------------
 Race DP Gap [FACT]: 0.0494
-Race DP Gap [OPINION]: 0.0234
+Race DP Gap [OPINION]: 0.0251
 
 
 SUPER-GROUP: POLITICAL VIEW
